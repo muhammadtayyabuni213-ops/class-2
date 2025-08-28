@@ -1,0 +1,25 @@
+.container{
+    background-color: black;
+    color: white;
+}
+.one{
+    width: 1550px;
+    height: 300px;
+    background-color: beige;
+
+}
+.two{
+    width: 800px;
+    height: 200px;
+    background-color: antiquewhite;
+    justify-items: center;
+    align-items: center;
+}
+.herosection{
+    width: 100%;
+    height: 200px;
+    background-color: cadetblue;
+}
+.button{
+    background-color: brown;
+}
